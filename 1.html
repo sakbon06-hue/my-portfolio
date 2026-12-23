@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About San Bonsak | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="nav"><a class="logo" href="index.html">bon<span>.sak</span></a><button class="menu" aria-label="Menu" aria-expanded="false">Menu</button>
+        <nav id="links"><a href="index.html" data-p="index">Home</a><a href="about.html#about">About</a><a href="about.html#education">Education</a><a href="about.html#skills">Skills</a><a href="about.html#projects">Projects</a><a href="about.html#cv">CV</a><a href="about.html#contact">Contact</a></nav>
+        <button
+            class="theme" aria-label="Toggle dark mode">Dark</button>
+    </header>
+    <main>
+        <section class="sec reveal" id="about">
+            <h2>About me</h2>
+            <p class="big">I'm an Information Technology student who loves programming, software development and web development. I like learning new tech and turning it into things people can use.</p>
+            <dl class="facts">
+                <div><dt>Full name</dt>
+                    <dd>San Bonsak</dd>
+                </div>
+                <div><dt>Date of birth</dt>
+                    <dd>25 October 2006</dd>
+                </div>
+                <div><dt>Major</dt>
+                    <dd>Information Technology</dd>
+                </div>
+                <div><dt>Phone</dt>
+                    <dd>0969 025 530</dd>
+                </div>
+                <div><dt>Email</dt>
+                    <dd>sakbon06@gmail.com</dd>
+                </div>
+            </dl>
+        </section>
+
+        <section class="sec alt reveal" id="education">
+            <h2>Education</h2>
+            <div class="card">
+                <h3>Information Technology</h3>
+                <p>Studying programming, software development, web development and database management.</p>
+                <p class="edit">School / University: [add yours here] · Years: [add here]</p>
+            </div>
+        </section>
+
+        <section class="sec reveal" id="skills">
+            <h2>Skills</h2>
+            <div class="grid">
+                <div class="card"><span class="tag">Learning</span>
+                    <h3>Java</h3>
+                    <p>Object-oriented programming and desktop apps.</p>
+                </div>
+                <div class="card"><span class="tag">Learning</span>
+                    <h3>C++</h3>
+                    <p>Programming fundamentals and problem solving.</p>
+                </div>
+                <div class="card"><span class="tag">Learning</span>
+                    <h3>HTML</h3>
+                    <p>Structuring web pages.</p>
+                </div>
+                <div class="card"><span class="tag">Learning</span>
+                    <h3>CSS</h3>
+                    <p>Responsive, good-looking layouts.</p>
+                </div>
+                <div class="card"><span class="tag">Learning</span>
+                    <h3>MySQL</h3>
+                    <p>Databases, tables and SQL queries.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="sec alt reveal" id="achievements">
+            <h2>Achievements</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Java Programming</h3>
+                    <p>Practiced Java to build computer applications.</p>
+                </div>
+                <div class="card">
+                    <h3>MySQL Database</h3>
+                    <p>Created databases and wrote SQL queries.</p>
+                </div>
+                <div class="card">
+                    <h3>Student Management System</h3>
+                    <p>Built a project combining Java and MySQL.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="sec reveal" id="projects">
+            <h2>Projects</h2>
+            <article class="proj">
+                <div class="shot">Add a screenshot:<br>assets/images/project-sms.jpg</div>
+                <div>
+                    <h3>Student Management System</h3>
+                    <p>A computer application designed to organize and manage student information.</p>
+                    <ul>
+                        <li>Organize student information</li>
+                        <li>Practice Java programming</li>
+                        <li>Learn database management</li>
+                        <li>Understand how management systems work</li>
+                    </ul>
+                    <p class="tags"><span class="tag">Java</span><span class="tag">MySQL</span><span class="tag">IntelliJ IDEA</span></p>
+                    <a class="btn dark" href="#">View Project</a></div>
+            </article>
+        </section>
+
+        <section class="sec alt reveal" id="goals">
+            <h2>Future goals</h2>
+            <p class="big">I want to become a skilled IT professional who builds useful software, and I'll keep learning and building to get there.</p>
+        </section>
+
+        <section class="sec reveal" id="cv">
+            <h2>My CV</h2>
+            <p>Put your PDF at <code>assets/cv/San-Bonsak-CV.pdf</code>.</p>
+            <div class="btns"><a class="btn dark" href="assets/cv/San-Bonsak-CV.pdf" target="_blank" rel="noopener">View CV</a><a class="btn line" href="assets/cv/San-Bonsak-CV.pdf" download>Download PDF</a></div>
+        </section>
+
+        <section class="sec alt reveal" id="contact">
+            <h2>Contact me</h2>
+            <p>San Bonsak · <a href="tel:0969025530">0969 025 530</a> · <a href="mailto:sakbon06@gmail.com">sakbon06@gmail.com</a></p>
+            <form action="mailto:sakbon06@gmail.com" method="post" enctype="text/plain">
+                <label>Name<input name="name" required></label><label>Email<input type="email" name="email" required></label>
+                <label>Subject<input name="subject"></label><label>Message<textarea name="message" rows="5" required></textarea></label>
+                <button class="btn dark" type="submit">Send message</button></form>
+            <p class="note">This form opens the visitor's email app. To send messages straight to your inbox, connect a service like Formspree.</p>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 San Bonsak</p>
+        <p class="soc"><a href="https://github.com/">GitHub</a><a href="https://linkedin.com/">LinkedIn</a><a href="https://facebook.com/">Facebook</a><a href="mailto:sakbon06@gmail.com">Email</a></p>
+    </footer><button class="top" aria-label="Back to top">↑</button>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
