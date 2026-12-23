@@ -1,0 +1,55 @@
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body */
+
+body {
+    background-color: #f0efff;
+    font-family: Georgia, serif;
+    padding: 13px 7%;
+}
+
+
+/* Hero Section */
+
+.hero {
+    height: 290px;
+    background-color: #f1e7ff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+
+/* Heading */
+
+.hero h1 {
+    font-size: 28px;
+    color: black;
+}
+
+
+/* Paragraph */
+
+.hero p {
+    font-size: 14px;
+    color: #333;
+}
+
+
+/* Button */
+
+.hero button {
+    padding: 3px 8px;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    cursor: pointer;
+}
